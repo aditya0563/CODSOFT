@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aditya Thakur — Full-Stack Web Developer</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Aditya Thakur, a full-stack web developer focused on robust architectures, type-safe toolchains, and scalable applications."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Header -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <span class="logo">Aditya.dev</span>
+          <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Connect</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Hero -->
+      <section class="container hero">
+        <h1 class="hero-title">
+          Full-Stack <br />
+          <span class="accent">Developer</span>
+        </h1>
+        <p class="hero-lede">
+          Building robust, scalable web applications through type-safe toolchains and modern monorepo architectures.
+        </p>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="container section bordered-top">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="assets/portrait.jpg" alt="Portrait of Aditya Thakur" width="1080" height="1350" />
+          </div>
+          <div>
+            <h2 class="eyebrow">Background</h2>
+            <p class="about-lede">
+              Based in India, I am a B.Tech Computer Science student specializing in advanced full-stack web development and scalable systems.
+            </p>
+            <p class="about-body">
+              My methodology is rooted in modern infrastructure—prioritizing performance and maintainability through Next.js, tRPC, and Drizzle ORM within Turborepo environments. I believe that good engineering is built on clean code and efficient architecture.
+            </p>
+
+            <div class="skills">
+              <h3 class="skills-title">Core Competencies</h3>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">Turborepo</span>
+                <span class="chip">tRPC</span>
+                <span class="chip">Drizzle ORM</span>
+                <span class="chip">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="work" class="works">
+        <div class="container">
+          <div class="works-head">
+            <h2 class="works-title">Selected<br />Works</h2>
+            <p class="works-meta">2025—2026</p>
+          </div>
+
+          <div class="works-grid">
+            <article class="project">
+              <div class="project-image">
+                <img
+                  src="assets/project-coolschool.jpg"
+                  alt="Coolschool AI Monorepo project interface"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Coolschool AI Monorepo</h3>
+                  <p>A full-stack scalable architecture deployed across Render and Vercel.</p>
+                </div>
+                <span class="view-link">View Project</span>
+              </div>
+            </article>
+
+            <article class="project project-offset">
+              <div class="project-image">
+                <img
+                  src="assets/project-boilerplate.jpg"
+                  alt="Advanced Full-Stack Boilerplate architecture diagram"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Advanced Boilerplate</h3>
+                  <p>Production-ready template utilizing Turborepo, tRPC, and Drizzle ORM.</p>
+                </div>
+                <span class="view-link">View Project</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Resume -->
+      <section id="contact" class="container section">
+        <div class="contact-grid">
+          <div>
+            <h2 class="eyebrow">Availability</h2>
+            <p class="contact-title">Open for new<br />opportunities.</p>
+            <a href="resume.pdf" download class="btn">Download Resume (PDF)</a>
+          </div>
+          <div class="contact-info">
+            <div class="contact-row">
+              <p class="contact-label">Email</p>
+              <a href="mailto:taditiya870@gmail.com" class="contact-value">taditiya870@gmail.com</a>
+            </div>
+            <div class="contact-row">
+              <p class="contact-label">Phone</p>
+              <p class="contact-value">+91 8368561449</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p class="copy">&copy; 2026 Aditya Thakur</p>
+          <div class="footer-links">
+            <a href="https://github.com/aditya0563" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:taditiya870@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script>
+      const lenis = new Lenis()
+
+      function raf(time) {
+        lenis.raf(time)
+        requestAnimationFrame(raf)
+      }
+
+      requestAnimationFrame(raf)
+    </script>
+  </body>
+</html>
