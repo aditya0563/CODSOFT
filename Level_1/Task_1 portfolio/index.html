@@ -21,8 +21,8 @@
       <!-- Header -->
       <header class="site-header">
         <div class="container header-inner">
-          <span class="logo">Aditya.dev</span>
-          <nav class="nav">
+          <a href="#" class="logo" aria-label="Go to homepage">Aditya.dev</a>
+          <nav class="nav" aria-label="Main Navigation">
             <a href="#about">About</a>
             <a href="#work">Work</a>
             <a href="#contact">Connect</a>
@@ -83,7 +83,7 @@
             <article class="project">
               <div class="project-image">
                 <img
-                  src="assets/project-coolschool.jpg"
+                  src="assets/project-coolschool.png"
                   alt="Coolschool AI Monorepo project interface"
                   loading="lazy"
                 />
@@ -93,14 +93,14 @@
                   <h3>Coolschool AI Monorepo</h3>
                   <p>A full-stack scalable architecture deployed across Render and Vercel.</p>
                 </div>
-                <span class="view-link">View Project</span>
+                <a href="#" class="view-link" aria-label="View Coolschool AI Monorepo Project">View Project</a>
               </div>
             </article>
 
             <article class="project project-offset">
               <div class="project-image">
                 <img
-                  src="assets/project-boilerplate.jpg"
+                  src="assets/project-boilerplate.png"
                   alt="Advanced Full-Stack Boilerplate architecture diagram"
                   loading="lazy"
                 />
@@ -110,7 +110,7 @@
                   <h3>Advanced Boilerplate</h3>
                   <p>Production-ready template utilizing Turborepo, tRPC, and Drizzle ORM.</p>
                 </div>
-                <span class="view-link">View Project</span>
+                <a href="#" class="view-link" aria-label="View Advanced Boilerplate Project">View Project</a>
               </div>
             </article>
           </div>
@@ -152,15 +152,8 @@
     </main>
 
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-    <script>
-      const lenis = new Lenis()
-
-      function raf(time) {
-        lenis.raf(time)
-        requestAnimationFrame(raf)
-      }
-
-      requestAnimationFrame(raf)
-    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
   </body>
 </html>
