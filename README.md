@@ -10,6 +10,7 @@ A responsive personal portfolio website built to showcase my skills, academic ba
 
 - **Tech Stack:** HTML5, CSS3
 - **Status:** Completed
+- **Live Link:** [View Project](https://aditya0563.github.io/CODSOFT/Level_1/Task_1%20portfolio/)
 
 ### Task 2: Landing Page
 
@@ -17,6 +18,7 @@ A visually appealing and user-friendly landing page designed to demonstrate stru
 
 - **Tech Stack:** HTML5, CSS3
 - **Status:** Completed
+- **Live Link:** [View Project](https://aditya0563.github.io/CODSOFT/Level_1/Task_2%20%20landing%20page/)
 
 ### Task 3: Interactive Calculator
 
@@ -24,13 +26,13 @@ A fully functional calculator application with an interactive interface and disp
 
 - **Tech Stack:** HTML5, CSS3, JavaScript
 - **Status:** Completed
+- **Live Link:** [View Project](https://aditya0563.github.io/CODSOFT/Level_1/Task_3%20calculator/index.html)
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Lenis (Smooth Scrolling Library)
 
 ## 👨‍💻 Author
 
